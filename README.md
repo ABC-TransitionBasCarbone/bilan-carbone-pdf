@@ -18,9 +18,11 @@ Install dependencies:
 
 ```bash
 yarn install
-yarn upgrade-interactive --latest
+yarn upgrade-interactive
 yarn playwright install chromium
 ```
+
+Use `yarn upgrade-interactive` to review semver-compatible updates. Keep the Playwright version aligned with the Docker image.
 
 ### Run locally in development mode
 
