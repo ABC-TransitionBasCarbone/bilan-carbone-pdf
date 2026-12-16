@@ -1,5 +1,5 @@
 # Use the official Playwright image which includes Node.js and browser dependencies
-FROM mcr.microsoft.com/playwright:v1.65.2-noble
+FROM mcr.microsoft.com/playwright:v1.66.0-noble
 
 # Set the working directory
 WORKDIR /app
